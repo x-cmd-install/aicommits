@@ -17,3 +17,15 @@
   origversion: null
   status: newest
   summary: Writes your git commit messages for you with AI
+- repo: vaur
+  srcname: aicommits
+  binname: aicommits
+  visiblename: aicommits
+  version: 5.0.1
+  origversion: 5.0.1-1
+  status: newest
+  summary: A CLI that writes your git commit messages for you with AI
+  maintainers:
+    - alphalynx@aur
+  licenses:
+    - MIT
